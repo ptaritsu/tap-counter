@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TC</string>
+    <string name="title_tap_bpm">Tap BPM</string>
+    <string name="bpm_unit">BPM</string>
+    <string name="tap_count">Taps: %1$d</string>
+    <string name="status_idle">Tap the screen to start</string>
+    <string name="status_continue">Keep tapping…</string>
+    <string name="status_ended">Ended — tap to restart</string>
+    <string name="status_too_fast">Too fast — ignored</string>
+    <string name="last_16">Last 16 taps</string>
+    <string name="last_32">Last 32 taps</string>
+    <string name="based_on_taps">Based on %1$d/%2$d taps</string>
+    <string name="uniformity">Uniformity</string>
+    <string name="cv_label">CV</string>
+    <string name="stability_very_steady">Very steady</string>
+    <string name="stability_steady">Steady</string>
+    <string name="stability_average">Average</string>
+    <string name="stability_unsteady">Unsteady</string>
+    <string name="std_dev">Std dev</string>
+    <string name="score">Score</string>
+    <string name="hint_bottom">Tap any blank area to record the beat</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_theme">Theme</string>
+    <string name="action_save">Save</string>
+    <string name="action_haptic">Haptic</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="saved_json">Saved to JSON</string>
+    <string name="no_data">--</string>
+    <string name="cv16">CV 16</string>
+    <string name="cv32">CV 32</string>
+</resources>
