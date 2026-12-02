@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TC</string>
+    <string name="title_tap_bpm">Tap BPM</string>
+    <string name="bpm_unit">BPM</string>
+    <string name="tap_count">点击次数：%1$d</string>
+    <string name="status_idle">点击屏幕开始</string>
+    <string name="status_continue">继续点击…</string>
+    <string name="status_ended">已结束，点击重新开始</string>
+    <string name="status_too_fast">过快，已忽略</string>
+    <string name="last_16">Last 16 tap BPM</string>
+    <string name="last_32">Last 32 tap BPM</string>
+    <string name="based_on_taps">基于 %1$d/%2$d taps</string>
+    <string name="uniformity">均匀度</string>
+    <string name="cv_label">CV</string>
+    <string name="stability_very_steady">很稳</string>
+    <string name="stability_steady">较稳</string>
+    <string name="stability_average">一般</string>
+    <string name="stability_unsteady">不稳</string>
+    <string name="std_dev">标准差</string>
+    <string name="score">评分</string>
+    <string name="hint_bottom">点击屏幕任意空白处记录节拍</string>
+    <string name="action_reset">重置</string>
+    <string name="action_theme">主题</string>
+    <string name="action_save">保存</string>
+    <string name="action_haptic">触感</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="saved_json">已保存为 JSON</string>
+    <string name="no_data">--</string>
+    <string name="cv16">CV16</string>
+    <string name="cv32">CV32</string>
+</resources>
