@@ -2,6 +2,8 @@
 
 点击屏幕测量 BPM 的 Android 应用。Kotlin + Jetpack Compose + Material 3。
 
+> 本项目由 **Xiaomi MiMo** 协助设计与开发。
+
 ## 项目结构
 
 ```
